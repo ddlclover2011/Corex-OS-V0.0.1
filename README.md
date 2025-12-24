@@ -1,0 +1,1 @@
+This is the first of the CorexOS version, at the current time, it is just a very buggy grey screen, i am working on that,, I am just one developer, the discord is https://discord.com/channels/1406252864220692550/1452999488615612560
